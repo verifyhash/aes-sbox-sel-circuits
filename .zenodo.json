@@ -1,0 +1,21 @@
+{
+  "title": "Combined AES S-Box / Inverse S-Box (aes-sbox-sel) Circuits at AND-Depth 6: 148 Gates (Depth 28) and 149 Gates (Depth 27)",
+  "upload_type": "software",
+  "description": "<p>Exhaustively verified (512/512) straight-line programs strictly over {AND, XOR, XNOR} (0 NOT gates) for the combined FIPS-197 AES S-box / Inverse S-box (aes-sbox-sel: c=0 computes S-box, c=1 computes InvS-box) at AND-depth 6:</p><ul><li><strong>148 gates (41 AND, 101 XOR, 6 XNOR, depth 28, AD=6)</strong> \u2014 new smallest known AND-depth-6 aes-sbox-sel circuit (-2 gates vs. Joe-b-20/xor-circuit-research 150g@d23, -3 gates vs. NIST usnistgov/Circuits 151g@d24; also 6 depth levels shallower and 1 AND-depth lower than Joe-b-20's 146g@d34, AD=7, 1 NOT).</li><li><strong>149 gates (41 AND, 102 XOR, 6 XNOR, depth 27, AD=6)</strong> \u2014 Pareto point at depth 27.</li></ul><p>Includes JSON and SLP circuit files, a zero-dependency Python 3 verifier from GF(2)[x]/(x^8+x^4+x^3+x+1) with must-fail mutation controls, and SHA-256 checksums.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "AES S-box",
+    "aes-sbox-sel",
+    "Boolean circuit",
+    "straight-line program",
+    "AND-depth",
+    "circuit complexity",
+    "FIPS-197"
+  ],
+  "version": "1.0.0"
+}

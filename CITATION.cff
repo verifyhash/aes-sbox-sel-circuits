@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these circuits, please cite them as below."
+title: "Combined AES S-Box / Inverse S-Box (aes-sbox-sel) Circuits at AND-Depth 6: 148 Gates (Depth 28) and 149 Gates (Depth 27)"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/verifyhash/aes-sbox-sel-circuits"
+abstract: "Exhaustively verified (512/512) {AND, XOR, XNOR} straight-line programs for the combined FIPS-197 AES S-box / Inverse S-box (aes-sbox-sel) at 41 AND gates and AND-depth 6, achieving 148 gates at depth 28 and 149 gates at depth 27."
+keywords:
+  - AES S-box
+  - aes-sbox-sel
+  - Boolean circuit
+  - straight-line program
+  - circuit complexity
+  - symmetric cryptography
